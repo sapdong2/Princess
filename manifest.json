@@ -1,12 +1,12 @@
 {
   "id": "/Princess/",
-  "name": "카드 맞추기",
-  "short_name": "카드 맞추기",
+  "name": "SD 카드",
+  "short_name": "SD 카드",
   "start_url": "/Princess/",
   "scope": "/Princess/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0c3b2b",
+  "background_color": "#0e0e0e",
   "theme_color": "#0c3b2b",
   "icons": [
     {
