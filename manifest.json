@@ -1,22 +1,22 @@
 {
-  "id": "/princess/",
+  "id": "/Princess/",
   "name": "카드 맞추기",
   "short_name": "카드 맞추기",
-  "start_url": "/princess/",
-  "scope": "/princess/",
+  "start_url": "/Princess/",
+  "scope": "/Princess/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0c3b2b",
   "theme_color": "#0c3b2b",
   "icons": [
     {
-      "src": "/princess/icon-192.png",
+      "src": "/Princess/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/princess/icon-512.png",
+      "src": "/Princess/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
